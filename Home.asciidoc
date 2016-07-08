@@ -1,6 +1,9 @@
 
 === Welcome to the gitbookTest wiki!
 
+some text
+
+image::images/icon.png[icon]
 
 '''
 
@@ -37,10 +40,6 @@ _[line-through]#italic#_
 link:https://github.com/Ivantyai/gitbookTest/wiki/second-page[related link to second page]
 
 link:https://github.com[absolute link to github.com]
-
-some text
-
-image::images/icon.png[icon]
 
 == Code
 
