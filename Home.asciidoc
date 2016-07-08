@@ -1,10 +1,41 @@
 
 === Welcome to the gitbookTest wiki!
 
+
+'''
+
 Next 
 
 *Bold*
 
 _[line-through]#italic#_
 
-[line-through]#strikethrougth#
+
+'''
+
+* bulleted list
+* bulleted list
+* bulleted list
+
+'''
+
+. nambered list
+. nambered list
+. nambered list
+
+'''
+
+|===
+| 0:0 | 1:0
+| 0:1, 1:1
+| 0:2, 1:2
+|===
+
+link:https://github.com/Ivantyai/gitbookTest/second-page.asciidoc[related link to second page]
+
+link:https://github.com[absolute link to github.com]
+
+
+
+
+
