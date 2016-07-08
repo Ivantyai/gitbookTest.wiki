@@ -1,0 +1,8 @@
+== Test formulae
+$$
+[sqrt(4) * sin(43) /  16 = ?]
+$$
+
+
+
+$$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$$
