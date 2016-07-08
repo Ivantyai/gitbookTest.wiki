@@ -38,15 +38,9 @@ link:https://github.com/Ivantyai/gitbookTest/second-page.asciidoc[related link t
 
 link:https://github.com[absolute link to github.com]
 
-'''
-
-== Image
-
 some text
 
 image::images/icon.png[icon]
-
-'''
 
 == Code
 
