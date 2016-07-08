@@ -4,7 +4,10 @@
 
 '''
 
-Next 
+
+> Next 
+
+
 
 *Bold*
 
@@ -27,13 +30,29 @@ _[line-through]#italic#_
 
 |===
 | 0:0 | 1:0
-| 0:1, 1:1
-| 0:2, 1:2
+| 0:1 | 1:1
+| 0:2 | 1:2
 |===
 
 link:https://github.com/Ivantyai/gitbookTest/second-page.asciidoc[related link to second page]
 
 link:https://github.com[absolute link to github.com]
+
+'''
+== Image
+image::images/icon.png[]
+'''
+== Code
+
+```
+public class Demo {
+  public static int counter = 0;
+}
+```
+
+'''
+== Math
+
 
 
 
