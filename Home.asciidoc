@@ -1,1 +1,10 @@
-Welcome to the gitbookTest wiki!
+
+=== Welcome to the gitbookTest wiki!
+
+Next 
+
+*Bold*
+
+_[line-through]#italic#_
+
+[line-through]#strikethrougth#
