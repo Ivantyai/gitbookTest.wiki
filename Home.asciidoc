@@ -40,7 +40,7 @@ link:https://github.com[absolute link to github.com]
 
 some text
 
-image::images/icon.png[icon]
+image:images/icon.png[icon]
 
 == Code
 
