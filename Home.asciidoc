@@ -1,16 +1,9 @@
 
 === Welcome to the gitbookTest wiki!
 
-some text
+some text.
 
 image::images/icon.png[icon]
-
-'''
-
-
-> Next 
-
-
 
 *Bold*
 
