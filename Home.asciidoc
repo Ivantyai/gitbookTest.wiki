@@ -34,7 +34,7 @@ _[line-through]#italic#_
 | 0:2 | 1:2
 |===
 
-link:https://github.com/Ivantyai/gitbookTest/second-page.asciidoc[related link to second page]
+link:https://github.com/Ivantyai/gitbookTest/second-page[related link to second page]
 
 link:https://github.com[absolute link to github.com]
 
