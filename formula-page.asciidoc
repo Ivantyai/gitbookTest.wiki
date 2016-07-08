@@ -1,4 +1,3 @@
-== Test formulae
 $$
 [sqrt(4) * sin(43) /  16 = ?]
 $$
