@@ -1,3 +1,5 @@
 This is a second page.
 
 image::images/icon.png[icon]
+
+image:images/icon.png[icon]
