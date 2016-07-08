@@ -2,14 +2,11 @@ This is a second page.
 
 image::images/icon.png[icon]
 
-.Block macro
-latexmath::[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
 
-.Delimited block
-[latexmath]
-++++
-\[C = \alpha + \beta Y^{\gamma} + \epsilon\]
-++++
+$$
+[sqrt(4) * sin(43) /  16 = ?]
+$$
 
-.Inline macro
-latexmath:[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
+
+
+asciimath:[sqrt(4)  = 2]
