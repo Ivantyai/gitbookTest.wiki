@@ -12,7 +12,7 @@ MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
 src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_CHTML">
 </script>
 
-<p>$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$</p>
+$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$
 
 $$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$$
 ++++
