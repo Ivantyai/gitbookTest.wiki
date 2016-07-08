@@ -1,11 +1,1 @@
-
-++++
-<script type="text/x-mathjax-config">
-  MathJax.Hub.Config({tex2jax: {inlineMath: [['$','$'], ['\\(','\\)']]}});
-</script>
-<script type="text/javascript" async  src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS_CHTML">
-</script>
-$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$
-\\(∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1\\)
-++++
-
+$$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$$
