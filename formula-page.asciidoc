@@ -4,4 +4,4 @@ $$
 
 
 
-$$∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1$$
+∑i=1ni=n(n+1)2andbold ∫0π2sinx dx=1
