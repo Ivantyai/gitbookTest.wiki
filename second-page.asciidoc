@@ -1,3 +1,15 @@
 This is a second page.
 
 image::images/icon.png[icon]
+
+.Block macro
+latexmath::[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
+
+.Delimited block
+[latexmath]
+++++
+\[C = \alpha + \beta Y^{\gamma} + \epsilon\]
+++++
+
+.Inline macro
+latexmath:[$C = \alpha + \beta Y^{\gamma} + \epsilon$]
