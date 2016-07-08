@@ -5,6 +5,7 @@ some text.
 
 image::images/icon.png[icon]
 
+
 *Bold*
 
 _[line-through]#italic#_
